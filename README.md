@@ -21,3 +21,4 @@ This repository contains my Python solutions for problems from the [Rosalind](ht
 | 010 | Consensus and Profile            | [010_cons.py](stronghold/010_cons.py) |
 | 011 | Mortal Fibonacci Rabbits         | [011_fibd.py](stronghold/011_fibd.py) |
 | 012 | Overlap Graphs                   | [012_grph.py](stronghold/012_grph.py) |
+| 013 | Calculating Expected Offspring   | [013_iev.py](stronghold/013_iev.py)   |
