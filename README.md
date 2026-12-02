@@ -22,3 +22,4 @@ This repository contains my Python solutions for problems from the [Rosalind](ht
 | 011 | Mortal Fibonacci Rabbits         | [011_fibd.py](stronghold/011_fibd.py) |
 | 012 | Overlap Graphs                   | [012_grph.py](stronghold/012_grph.py) |
 | 013 | Calculating Expected Offspring   | [013_iev.py](stronghold/013_iev.py)   |
+| 014 | Finding a Shared Motif           | [014_lcsm.py](stronghold/014_lcsm.py) |
