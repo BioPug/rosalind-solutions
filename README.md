@@ -24,3 +24,4 @@ This repository contains my Python solutions for problems from the [Rosalind](ht
 | 013 | Calculating Expected Offspring   | [013_iev.py](stronghold/013_iev.py)   |
 | 014 | Finding a Shared Motif           | [014_lcsm.py](stronghold/014_lcsm.py) |
 | 015 | Independent Alleles              | [015_lia.py](stronghold/015_lia.py)   |
+| 016 | Finding a Protein Motif          | [016_mprt.py](stronghold/016_mprt.py) |
